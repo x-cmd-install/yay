@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,862 · **Forks**: 440 · **Open issues**: 1,652 · **Contributors**: 163
+- **Stars**: 13,866 · **Forks**: 440 · **Open issues**: 1,652 · **Contributors**: 163
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 10 | 11 | 3 | 3 | 12 |
-| last60d | 2026-10-04 | 1 | 13 | 17 | 5 | 8 | 14 |
-| 90d | 2026-09-04 | 1 | 17 | 18 | 6 | 10 | 26 |
-| last180d | 2026-06-06 | 4 | 89 | 26 | 33 | 28 | 87 |
-| 360d | 2025-12-08 | 7 | 150 | 31 | 52 | 51 | 154 |
-| last720d | 2024-12-13 | 10 | 238 | 33 | 101 | 80 | 242 |
+| 30d | 2026-11-04 | 0 | 10 | 11 | 3 | 3 | 12 |
+| last60d | 2026-10-05 | 1 | 13 | 17 | 5 | 8 | 14 |
+| 90d | 2026-09-05 | 1 | 17 | 18 | 6 | 10 | 26 |
+| last180d | 2026-06-07 | 4 | 86 | 26 | 32 | 28 | 87 |
+| 360d | 2025-12-09 | 7 | 150 | 31 | 51 | 51 | 154 |
+| last720d | 2024-12-14 | 10 | 238 | 33 | 101 | 80 | 242 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:07:22Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:08:13Z._
