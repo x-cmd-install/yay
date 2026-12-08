@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,868 · **Forks**: 440 · **Open issues**: 1,653 · **Contributors**: 163
+- **Stars**: 13,873 · **Forks**: 440 · **Open issues**: 1,654 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 105 · **Merged PRs**: 1136 · **Open PRs**: 37 · **Closed issues**: 1459 · **Open issues**: 194 · **Commits**: 2481
+- **Releases**: 105 · **Merged PRs**: 1136 · **Open PRs**: 37 · **Closed issues**: 1459 · **Open issues**: 195 · **Commits**: 2481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 10 | 10 | 3 | 3 | 10 |
-| last60d | 2026-10-07 | 1 | 13 | 16 | 5 | 8 | 14 |
-| 90d | 2026-09-07 | 1 | 17 | 18 | 6 | 11 | 26 |
-| last180d | 2026-06-09 | 3 | 84 | 26 | 32 | 29 | 78 |
-| 360d | 2025-12-11 | 7 | 150 | 31 | 50 | 52 | 151 |
-| last720d | 2024-12-16 | 10 | 238 | 33 | 100 | 81 | 242 |
+| 30d | 2026-11-08 | 0 | 10 | 10 | 3 | 4 | 10 |
+| last60d | 2026-10-09 | 1 | 13 | 15 | 5 | 9 | 14 |
+| 90d | 2026-09-09 | 1 | 17 | 18 | 6 | 12 | 26 |
+| last180d | 2026-06-11 | 3 | 83 | 26 | 32 | 30 | 78 |
+| 360d | 2025-12-13 | 7 | 148 | 31 | 49 | 53 | 151 |
+| last720d | 2024-12-18 | 10 | 238 | 33 | 100 | 82 | 242 |
 
 ## Release assets
 
@@ -72,6 +72,14 @@ Lowest-scoring checks:
 | [yay_13.1.0_aarch64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_aarch64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
 | [yay_13.1.0_armv7h.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_armv7h.tar.gz) | 4.8 MiB | `native/linux/arm` |
 | [yay_13.1.0_x86_64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_x86_64.tar.gz) | 5.0 MiB | `native/linux/x64` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/yay). **8** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `13.0.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -82,4 +90,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:03:56Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:49:14Z._
