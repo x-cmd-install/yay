@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 10 | 10 | 3 | 4 | 10 |
-| last60d | 2026-10-09 | 1 | 13 | 15 | 5 | 9 | 14 |
-| 90d | 2026-09-09 | 1 | 17 | 18 | 6 | 12 | 26 |
-| last180d | 2026-06-11 | 3 | 83 | 26 | 32 | 30 | 78 |
-| 360d | 2025-12-13 | 7 | 148 | 31 | 49 | 53 | 151 |
-| last720d | 2024-12-18 | 10 | 238 | 33 | 100 | 82 | 242 |
+| 30d | 2026-11-09 | 0 | 9 | 9 | 3 | 4 | 10 |
+| last60d | 2026-10-10 | 1 | 13 | 15 | 5 | 9 | 14 |
+| 90d | 2026-09-10 | 1 | 17 | 18 | 6 | 12 | 26 |
+| last180d | 2026-06-12 | 3 | 83 | 26 | 32 | 29 | 78 |
+| 360d | 2025-12-14 | 5 | 147 | 31 | 46 | 52 | 151 |
+| last720d | 2024-12-19 | 10 | 238 | 33 | 100 | 82 | 242 |
 
 ## Release assets
 
@@ -72,14 +72,6 @@ Lowest-scoring checks:
 | [yay_13.1.0_aarch64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_aarch64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
 | [yay_13.1.0_armv7h.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_armv7h.tar.gz) | 4.8 MiB | `native/linux/arm` |
 | [yay_13.1.0_x86_64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_x86_64.tar.gz) | 5.0 MiB | `native/linux/x64` |
-
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/yay). **8** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `13.0.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +82,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:49:14Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:44:47Z._
