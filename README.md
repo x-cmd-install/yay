@@ -30,7 +30,7 @@ Overall score: **7.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/18 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/17 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v13.1.0` (2026-10-28)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-14
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 13,874 · **Forks**: 441 · **Open issues**: 1,655 · **Contributors**: 163
+- **Stars**: 13,875 · **Forks**: 442 · **Open issues**: 1,655 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 105 · **Merged PRs**: 1136 · **Open PRs**: 41 · **Closed issues**: 1459 · **Open issues**: 196 · **Commits**: 2481
+- **Releases**: 105 · **Merged PRs**: 1137 · **Open PRs**: 42 · **Closed issues**: 1459 · **Open issues**: 196 · **Commits**: 2482
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 11 | 3 | 3 | 4 |
-| last60d | 2026-10-14 | 1 | 13 | 18 | 5 | 10 | 14 |
-| 90d | 2026-09-14 | 1 | 16 | 22 | 6 | 12 | 24 |
-| last180d | 2026-06-16 | 3 | 72 | 30 | 27 | 28 | 63 |
-| 360d | 2025-12-18 | 4 | 147 | 35 | 46 | 50 | 140 |
-| last720d | 2024-12-23 | 10 | 232 | 37 | 100 | 83 | 236 |
+| 30d | 2026-11-14 | 0 | 3 | 11 | 3 | 3 | 5 |
+| last60d | 2026-10-15 | 1 | 14 | 19 | 5 | 10 | 15 |
+| 90d | 2026-09-15 | 1 | 17 | 23 | 6 | 12 | 25 |
+| last180d | 2026-06-17 | 3 | 67 | 31 | 26 | 28 | 64 |
+| 360d | 2025-12-19 | 4 | 147 | 35 | 46 | 50 | 141 |
+| last720d | 2024-12-24 | 10 | 233 | 38 | 100 | 82 | 235 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:52:26Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:16:36Z._
