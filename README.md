@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,878 · **Forks**: 442 · **Open issues**: 1,655 · **Contributors**: 163
+- **Stars**: 13,876 · **Forks**: 442 · **Open issues**: 1,655 · **Contributors**: 163
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 1 | 10 | 2 | 3 | 5 |
-| last60d | 2026-10-19 | 1 | 14 | 20 | 5 | 10 | 15 |
-| 90d | 2026-09-19 | 1 | 15 | 24 | 6 | 12 | 25 |
-| last180d | 2026-06-21 | 1 | 62 | 32 | 23 | 24 | 64 |
-| 360d | 2025-12-23 | 4 | 139 | 36 | 46 | 48 | 141 |
-| last720d | 2024-12-28 | 10 | 228 | 39 | 100 | 82 | 235 |
+| 30d | 2026-11-19 | 0 | 1 | 10 | 1 | 3 | 5 |
+| last60d | 2026-10-20 | 1 | 14 | 20 | 5 | 10 | 15 |
+| 90d | 2026-09-20 | 1 | 15 | 24 | 6 | 12 | 25 |
+| last180d | 2026-06-22 | 1 | 62 | 32 | 23 | 22 | 64 |
+| 360d | 2025-12-24 | 4 | 134 | 36 | 45 | 48 | 141 |
+| last720d | 2024-12-29 | 10 | 228 | 39 | 100 | 82 | 235 |
 
 ## Release assets
 
@@ -72,6 +72,14 @@ Lowest-scoring checks:
 | [yay_13.1.0_aarch64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_aarch64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
 | [yay_13.1.0_armv7h.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_armv7h.tar.gz) | 4.8 MiB | `native/linux/arm` |
 | [yay_13.1.0_x86_64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_x86_64.tar.gz) | 5.0 MiB | `native/linux/x64` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/yay). **8** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `13.0.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -82,4 +90,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:48Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:01:31Z._
