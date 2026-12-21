@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 10 | 1 | 3 | 5 |
-| last60d | 2026-10-21 | 1 | 14 | 20 | 5 | 10 | 15 |
-| 90d | 2026-09-21 | 1 | 15 | 24 | 6 | 12 | 25 |
-| last180d | 2026-06-23 | 1 | 61 | 32 | 23 | 22 | 64 |
-| 360d | 2025-12-25 | 4 | 133 | 36 | 45 | 48 | 141 |
-| last720d | 2024-12-30 | 10 | 228 | 39 | 100 | 82 | 235 |
+| 30d | 2026-11-21 | 0 | 1 | 9 | 0 | 3 | 1 |
+| last60d | 2026-10-22 | 1 | 14 | 20 | 5 | 10 | 15 |
+| 90d | 2026-09-22 | 1 | 14 | 24 | 6 | 12 | 15 |
+| last180d | 2026-06-24 | 1 | 61 | 32 | 23 | 21 | 61 |
+| 360d | 2025-12-26 | 4 | 133 | 36 | 45 | 48 | 134 |
+| last720d | 2024-12-31 | 10 | 228 | 39 | 100 | 82 | 234 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:57:17Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:26:15Z._
