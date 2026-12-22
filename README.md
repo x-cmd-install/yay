@@ -14,12 +14,12 @@ x install yay
 
 ## Code insight
 
-Total: **29,397** lines of code across **184** files in the top 5 languages.
+Total: **31,536** lines of code across **200** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 28,960 | 939 | 4,952 | 163 |
-| Lua | 224 | 364 | 79 | 7 |
+| Go | 31,099 | 1,089 | 5,470 | 179 |
+| Lua | 224 | 369 | 81 | 7 |
 | Makefile | 107 | 1 | 27 | 1 |
 | Json | 53 | 0 | 0 | 12 |
 | Bitbake | 29 | 53 | 15 | 1 |
@@ -42,36 +42,36 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v13.1.0` (2026-10-28)
-- **Last commit**: 2026-12-14
+- **Latest**: `v13.1.1` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 13,876 · **Forks**: 442 · **Open issues**: 1,655 · **Contributors**: 163
+- **Stars**: 13,874 · **Forks**: 442 · **Open issues**: 1,655 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 105 · **Merged PRs**: 1137 · **Open PRs**: 42 · **Closed issues**: 1459 · **Open issues**: 196 · **Commits**: 2482
+- **Releases**: 106 · **Merged PRs**: 1149 · **Open PRs**: 36 · **Closed issues**: 1463 · **Open issues**: 192 · **Commits**: 2494
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 9 | 0 | 3 | 1 |
-| last60d | 2026-10-22 | 1 | 14 | 20 | 5 | 10 | 15 |
-| 90d | 2026-09-22 | 1 | 14 | 24 | 6 | 12 | 15 |
-| last180d | 2026-06-24 | 1 | 61 | 32 | 23 | 21 | 61 |
-| 360d | 2025-12-26 | 4 | 133 | 36 | 45 | 48 | 134 |
-| last720d | 2024-12-31 | 10 | 228 | 39 | 100 | 82 | 234 |
+| 30d | 2026-11-22 | 1 | 10 | 6 | 0 | 3 | 13 |
+| last60d | 2026-10-23 | 2 | 24 | 17 | 6 | 9 | 27 |
+| 90d | 2026-09-23 | 2 | 26 | 20 | 8 | 10 | 27 |
+| last180d | 2026-06-25 | 2 | 73 | 28 | 24 | 19 | 73 |
+| 360d | 2025-12-27 | 5 | 145 | 32 | 48 | 45 | 146 |
+| last720d | 2025-01-01 | 11 | 240 | 35 | 103 | 78 | 246 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [yay_13.1.0_aarch64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_aarch64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
-| [yay_13.1.0_armv7h.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_armv7h.tar.gz) | 4.8 MiB | `native/linux/arm` |
-| [yay_13.1.0_x86_64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.0/yay_13.1.0_x86_64.tar.gz) | 5.0 MiB | `native/linux/x64` |
+| [yay_13.1.1_aarch64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_aarch64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
+| [yay_13.1.1_armv7h.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_armv7h.tar.gz) | 4.8 MiB | `native/linux/arm` |
+| [yay_13.1.1_x86_64.tar.gz](https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_x86_64.tar.gz) | 5.0 MiB | `native/linux/x64` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for yay lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:26:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:59:17Z._
