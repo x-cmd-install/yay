@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4706071,
       "digest": "sha256:c180429bb96ec68b4ef82b2562594eb8190fc2279493d6b24681d4b5121e8d07",
-      "download_count": 390,
+      "download_count": 543,
       "created_at": "2026-12-21T10:00:50Z",
       "updated_at": "2026-12-21T10:00:52Z",
       "browser_download_url": "https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5051698,
       "digest": "sha256:8ba7565e324f94fe985f2ba0a9cf156c742a93964be1c55a59c2b162c00c52bd",
-      "download_count": 37,
+      "download_count": 49,
       "created_at": "2026-12-21T10:00:50Z",
       "updated_at": "2026-12-21T10:00:52Z",
       "browser_download_url": "https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_armv7h.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5244921,
       "digest": "sha256:1b3f9049ce9482bcace58d8612e906afc1cd7fd7c9852d4546f5e3227862c8da",
-      "download_count": 18531,
+      "download_count": 22767,
       "created_at": "2026-12-21T10:00:50Z",
       "updated_at": "2026-12-21T10:00:51Z",
       "browser_download_url": "https://github.com/Jguer/yay/releases/download/v13.1.1/yay_13.1.1_x86_64.tar.gz"
